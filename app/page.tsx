@@ -20,7 +20,7 @@ export default function Accueil() {
           <li>Vous voyez quand chaque client l&apos;a lu.</li>
         </ul>
         <a
-          href="#"
+          href="https://buy.stripe.com/test_4gMaER4O2dF28hu9sS6c000"
           className="mt-8 block rounded-md bg-petrole px-6 py-4 text-center text-lg font-bold text-white active:bg-encre"
         >
           Commencer, c&apos;est gratuit
